@@ -36,7 +36,7 @@ Une fois le plan validé par toi, Claude Code passe à l'action, dans ton projet
   corrigé, pas montré ;
 - il **publie** quand tu dis oui : GitHub, puis Vercel, et ta page est en ligne ;
 - et chaque matin, **ton mail te dit quelles nouvelles pages faire découvrir à
-  Google**. Les jours où il n'y a rien à faire, il ne t'embête pas.
+  Google**. Les jours où il n'y a rien à faire indexer, cette ligne disparaît, et ton mail du matin arrive quand même.
 
 Ce que des agences facturent, à ton nom, dans ton projet.
 
