@@ -83,10 +83,10 @@ fichier, sur ton ordinateur. Ce fichier ne part jamais sur GitHub, et le skill l
 vérifie avant le premier relevé.
 
 **3. Demande à Claude Code d'installer le skill.** Copie cette phrase dans
-Claude Code, en remplaçant le chemin par celui du dossier que tu as téléchargé :
+Claude Code :
 
-> Installe le skill qui se trouve dans le dossier CHEMIN-DU-DOSSIER : copie son
-> contenu dans ~/.claude/skills/seo-strategie (sans le README ni le dossier .git),
+> Installe le skill seo-strategie depuis https://github.com/jeremie-chiari/seo-strategie :
+> copie son contenu dans ~/.claude/skills/seo-strategie (sans le README ni le dossier .git),
 > rends les scripts exécutables, vérifie que ma version de Node est au moins la
 > 20.6, puis confirme-moi que le skill est bien en place.
 
