@@ -55,7 +55,7 @@ La seule nouveauté : **un compte DataForSEO**, l'outil qui mesure la demande.
 ## Ce que ça coûte
 
 DataForSEO se paie à l'usage, sans abonnement : tu recharges ton compte, et
-chaque relevé coûte quelques centimes. Le skill fait toujours un **essai à blanc
+chaque relevé coûte de quelques centimes à quelques euros, selon sa taille. Le skill fait toujours un **essai à blanc
 gratuit** avant de dépenser, te demande ton accord avant chaque relevé payant, et
 refuse de payer deux fois le même relevé dans la journée. Un relevé par trimestre
 suffit.
