@@ -2,7 +2,7 @@
 name: seo-strategie
 description: >-
   Stratégie SEO complète sur le site de l'utilisateur, de l'enquête à la mise en
-  service, édition élève de La méthode Skilzy. Mesure la demande réelle avec son
+  service, édition élève. Mesure la demande réelle avec son
   propre compte DataForSEO (volumes, difficulté organique, concurrents, intentions
   d'achat sans page) AVANT de choisir les sujets, croise avec Search Console, rend
   un plan daté et chiffré. Puis, une fois ce plan validé, installe la suite dans le
