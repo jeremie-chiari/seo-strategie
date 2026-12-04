@@ -1,6 +1,6 @@
 # seo-strategie, édition élève
 
-*Un skill Claude Code de La méthode Skilzy.*
+*Un skill Claude Code pour préparer et développer le référencement de ton site.*
 
 ## Ton site est en ligne. Maintenant, il faut qu'on le trouve.
 
@@ -42,7 +42,7 @@ Ce que des agences facturent, à ton nom, dans ton projet.
 
 ## Ce qu'il te faut
 
-Tu as déjà presque tout si tu as suivi La méthode Skilzy :
+Avant de commencer, vérifie que tu disposes des éléments suivants :
 
 - ton projet ouvert dans **VS Code**, avec **Claude Code** ;
 - ton site **mis en ligne par Vercel** depuis **GitHub** ;
